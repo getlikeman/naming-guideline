@@ -1,5 +1,7 @@
 # naming-guideline
 
+[![skills.sh](https://skills.sh/b/getlikeman/naming-guideline)](https://skills.sh/getlikeman/naming-guideline)
+
 An agent skill that audits the names in a project and reports which ones to change and why. Agents
 also use it to pick a good name while they write code.
 
